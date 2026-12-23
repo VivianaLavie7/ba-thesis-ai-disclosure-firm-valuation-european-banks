@@ -1,0 +1,51 @@
+id,part,stratum,term_id,bank,page,keyword
+1,removed,R08,R08,LLOYLN,1,Model risk
+2,final,random,C02,BPEIM,19,AI
+3,removed,R08,R08,SHAWLN,283,Cybersecurity
+4,final,random,C01,CABKSM,63,artificial intelligence
+5,final,R08,R08,INGPW,1,model risk
+6,final,R08,R08,SHAWLN,127,model risk
+7,removed,R08,R08,MBIM,209,data protection
+8,removed,V05,V05,BPEIM,229,fairness
+9,removed,R08,R08,LLOYLN,1,Model Risk
+10,final,random,C02,DBKGY,380,AI
+11,final,R08,R08,BARCLN,252,Model Risk
+12,final,random,C02,NLBRSV,1,AI
+13,removed,R08,R08,BARCLN,231,cybersecurity
+14,removed,R08,R08,FBKIM,251,cybersecurity
+15,removed,R08,R08,LLOYLN,1,Model risk
+16,final,random,C02,STANLN,11,AI
+17,final,R08,R08,NLBRSV,1,GDPR
+18,final,random,C01,CEIM,25,artificial intelligence
+19,removed,R08,R08,CABKSM,437,Data protection
+20,removed,R08,R08,NDAFH,181,cybersecurity
+21,removed,V05,V05,BMPSIM,44,accountability
+22,removed,V05,V05,SHAWLN,283,Transparency
+23,final,V05,V05,BARCLN,238,bias
+24,final,V05,V05,BBVASM,47,transparency
+25,removed,R08,R08,ALPHAGA,143,Data Protection
+26,removed,R08,R08,LLOYLN,1,model validation
+27,final,random,C02,MORGNO,2,AI
+28,removed,V05,V05,BGEOLN,143,Transparency
+29,final,R08,R08,BARCLN,240,Model risk
+30,removed,R08,R08,GLEFP,171,GDPR
+31,final,V05,V05,MTROLN,1,transparency
+32,removed,C12,C12,BBVASM,195,digital assistant
+33,removed,R08,R08,HSBALN,365,creditworthiness
+34,final,V05,V05,JYSKDC,128,transparency
+35,removed,C12,C12,CBKGR,218,virtual assistant
+36,final,random,C02,SANSM,359,AI
+37,final,random,C02,RBIAV,1,AI
+38,final,random,C02,CMBNSW,28,AI
+39,final,random,R04,AIBGID,1,AI Risk
+40,final,R08,R08,BNPFP,373,discrimination
+41,final,R08,R08,KBCBB,1,data protection
+42,final,random,V05,NLBRSV,1,transparency
+43,final,R08,R08,NLBRSV,1,robustness
+44,final,R08,R08,CEIM,94,GDPR
+45,final,random,C02,BARCLN,238,AI
+46,final,V05,V05,AIBGID,1,Accountability
+47,final,random,C02,NWGLN,80,AI
+48,final,random,G01,HSBALN,13,GenAI
+49,removed,R08,R08,SEBASS,84,GDPR
+50,final,R08,R08,CABKSM,544,cybersecurity

@@ -1,0 +1,2763 @@
+{
+"main": [
+[
+[
+"ai_core",
+"artificial intelligence",
+"We use artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"We use artificial intelligence (AI) to detect fraud",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"AI-based",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"ai_core",
+"AI",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+]
+],
+[
+[
+"gen_ai",
+"Generative AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"GenAI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+]
+],
+[
+[
+"gen_ai",
+"Large language models",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"LLMs",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"ChatGPT",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+],
+[
+"gen_ai",
+"GPT-4o",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+]
+],
+[
+[
+"ai_risk_reg",
+"EU AI Act",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Regulation (EU) 2024/1689",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+]
+],
+[
+[
+"ai_risk_reg",
+"Artificial Intelligence Act",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R01"
+],
+[
+"ai_risk_reg",
+"high-risk AI systems",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R02"
+]
+],
+[
+[
+"ai_core",
+"Machine learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"deep learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"neural networks",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+]
+],
+[
+[
+"ai_core",
+"Supervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"unsupervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"clustering algorithms",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C05"
+]
+],
+[
+[
+"ai_core",
+"Natural language processing",
+"Natural language processing and computer vision; speech recognition",
+"C06"
+],
+[
+"ai_core",
+"computer vision",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+],
+[
+"ai_core",
+"speech recognition",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+]
+],
+[
+[
+"ai_core",
+"chatbot",
+"Our chatbot and virtual assistant answer customer questions",
+"C08"
+]
+],
+[],
+[
+[
+"ai_core",
+"Robo-advisors",
+"Robo-advisors and robo advice gained clients",
+"C10"
+],
+[
+"ai_core",
+"robo advice",
+"Robo-advisors and robo advice gained clients",
+"C10"
+]
+],
+[
+[
+"ai_core",
+"Intelligent automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+],
+[
+"ai_core",
+"cognitive automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+]
+],
+[
+[
+"ai_core",
+"Predictive analytics",
+"Predictive analytics using AI improved collections",
+"C12"
+],
+[
+"ai_core",
+"AI",
+"Predictive analytics using AI improved collections",
+"C02"
+]
+],
+[],
+[
+[
+"ai_governance",
+"Transparency",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_governance",
+"accountability",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_core",
+"AI",
+"Transparency and accountability of AI models are monitored",
+"C02"
+]
+],
+[],
+[
+[
+"ai_governance",
+"Fairness",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"bias",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"algorithmic decision-making",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V03"
+]
+],
+[
+[
+"ai_core",
+"AI",
+"Bias in our lending; AI is used elsewhere",
+"C02"
+]
+],
+[
+[
+"ai_risk_reg",
+"Model risk",
+"Model risk from AI models is managed by the second line",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Model risk from AI models is managed by the second line",
+"C02"
+]
+],
+[],
+[
+[
+"ai_risk_reg",
+"Cybersecurity",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"data protection",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"GDPR",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"C02"
+]
+],
+[
+[
+"ai_risk_reg",
+"cybersecurity",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"responsible AI",
+"The bank adopted responsible AI principles and an AI policy",
+"V01"
+],
+[
+"ai_governance",
+"AI policy",
+"The bank adopted responsible AI principles and an AI policy",
+"V07"
+]
+],
+[
+[
+"ai_governance",
+"Trustworthy AI",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI ethics",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI governance",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V06"
+]
+],
+[
+[
+"ai_governance",
+"Human-in-the-loop",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"explainable AI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"XAI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+]
+],
+[
+[
+"ai_governance",
+"AI literacy",
+"AI literacy training under Article 4 of the AI Act",
+"V02"
+],
+[
+"ai_risk_reg",
+"AI Act",
+"AI literacy training under Article 4 of the AI Act",
+"R01"
+]
+],
+[
+[
+"ai_risk_reg",
+"Deepfakes",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R03"
+],
+[
+"ai_risk_reg",
+"AI-enabled fraud",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R09"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI-driven cyber attacks",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R09"
+],
+[
+"ai_risk_reg",
+"hallucinations",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R07"
+],
+[
+"gen_ai",
+"AI assistants",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"G06"
+]
+],
+[
+[
+"gen_ai",
+"Microsoft Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+],
+[
+"gen_ai",
+"GitHub Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+]
+],
+[
+[
+"gen_ai",
+"Agentic AI",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"AI agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"autonomous agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+]
+],
+[
+[
+"gen_ai",
+"Prompt engineering",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+],
+[
+"gen_ai",
+"retrieval-augmented generation",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+]
+],
+[
+[
+"gen_ai",
+"General-purpose AI models",
+"General-purpose AI models and foundation models",
+"G04"
+],
+[
+"gen_ai",
+"foundation models",
+"General-purpose AI models and foundation models",
+"G04"
+]
+],
+[],
+[
+[
+"ai_core",
+"NLP",
+"NLP is used in AI pipelines",
+"C09"
+],
+[
+"ai_core",
+"AI",
+"NLP is used in AI pipelines",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"A.I.",
+"Aviación Antares, A.I.E",
+"C01"
+],
+[
+"ai_core",
+"A.I.",
+"and Naviera Trans Gas, A.I.E",
+"C01"
+]
+],
+[],
+[
+[
+"ai_governance",
+"ai policy",
+"The ai policy covers cybersecurity",
+"V07"
+],
+[
+"ai_risk_reg",
+"cybersecurity",
+"The ai policy covers cybersecurity",
+"R08"
+]
+],
+[
+[
+"ai_risk_reg",
+"Creditworthiness",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+],
+[
+"ai_risk_reg",
+"credit scoring",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+]
+],
+[
+[
+"ai_core",
+"AI",
+"Robustness (i) of AI models and (ii) discrimination in credit scoring",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"Automated decision-making",
+"Automated decision-making — human oversight — applies to AI",
+"V03"
+],
+[
+"ai_core",
+"AI",
+"Automated decision-making — human oversight — applies to AI",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"Recommender systems",
+"Recommender systems, information extraction and machine translation",
+"C05"
+],
+[
+"ai_core",
+"information extraction",
+"Recommender systems, information extraction and machine translation",
+"C06"
+],
+[
+"ai_core",
+"machine translation",
+"Recommender systems, information extraction and machine translation",
+"C06"
+]
+],
+[
+[
+"ai_core",
+"intelligent systems",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"object recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"image recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"kernel methods",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C04"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"AI-related risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"risks associated with artificial intelligence",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI regulation",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"AI compliance",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"regulation of AI",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"algorithmic bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+],
+[
+"ai_risk_reg",
+"AI bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+]
+],
+[
+[
+"ai_core",
+"artificial intelligence",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"AI",
+"OurAI-based credit models and AI/ML platform went live",
+"C02"
+]
+],
+[
+[
+"gen_ai",
+"GenAI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+]
+],
+[
+[
+"gen_ai",
+"LLMs",
+"Largelanguage models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"ChatGPT",
+"Largelanguage models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+],
+[
+"gen_ai",
+"GPT-4o",
+"Largelanguage models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI Act",
+"TheEU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Regulation (EU) 2024/1689",
+"TheEU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+]
+],
+[
+[
+"ai_core",
+"artificial intelligence",
+"We use artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"We use artificial intelligence (AI) to detect fraud",
+"C02"
+],
+[
+"ai_core",
+"AI-based",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"ai_core",
+"AI",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"gen_ai",
+"Generative AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"GenAI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"Large language models",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"LLMs",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"ChatGPT",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+],
+[
+"gen_ai",
+"GPT-4o",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+]
+],
+[
+[
+"ai_risk_reg",
+"EU AI Act",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Regulation (EU) 2024/1689",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Artificial Intelligence Act",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R01"
+],
+[
+"ai_risk_reg",
+"high-risk AI systems",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R02"
+],
+[
+"ai_core",
+"Machine learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"deep learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"neural networks",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"Supervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"unsupervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"clustering algorithms",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C05"
+]
+],
+[
+[
+"ai_core",
+"Natural language processing",
+"Natural language processing and computer vision; speech recognition",
+"C06"
+],
+[
+"ai_core",
+"computer vision",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+],
+[
+"ai_core",
+"speech recognition",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+],
+[
+"ai_core",
+"chatbot",
+"Our chatbot and virtual assistant answer customer questions",
+"C08"
+],
+[
+"ai_core",
+"Robo-advisors",
+"Robo-advisors and robo advice gained clients",
+"C10"
+],
+[
+"ai_core",
+"robo advice",
+"Robo-advisors and robo advice gained clients",
+"C10"
+]
+],
+[
+[
+"ai_core",
+"Intelligent automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+],
+[
+"ai_core",
+"cognitive automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+],
+[
+"ai_core",
+"Predictive analytics",
+"Predictive analytics using AI improved collections",
+"C12"
+],
+[
+"ai_core",
+"AI",
+"Predictive analytics using AI improved collections",
+"C02"
+],
+[
+"ai_governance",
+"Transparency",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_governance",
+"accountability",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_core",
+"AI",
+"Transparency and accountability of AI models are monitored",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"Fairness",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"bias",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"algorithmic decision-making",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V03"
+],
+[
+"ai_core",
+"AI",
+"Bias in our lending; AI is used elsewhere",
+"C02"
+],
+[
+"ai_risk_reg",
+"Model risk",
+"Model risk from AI models is managed by the second line",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Model risk from AI models is managed by the second line",
+"C02"
+]
+],
+[
+[
+"ai_risk_reg",
+"Cybersecurity",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"data protection",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"GDPR",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"C02"
+],
+[
+"ai_risk_reg",
+"cybersecurity",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"C02"
+],
+[
+"ai_governance",
+"responsible AI",
+"The bank adopted responsible AI principles and an AI policy",
+"V01"
+],
+[
+"ai_governance",
+"AI policy",
+"The bank adopted responsible AI principles and an AI policy",
+"V07"
+]
+],
+[
+[
+"ai_governance",
+"Trustworthy AI",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI ethics",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI governance",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V06"
+],
+[
+"ai_governance",
+"Human-in-the-loop",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"explainable AI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"XAI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"AI literacy",
+"AI literacy training under Article 4 of the AI Act",
+"V02"
+],
+[
+"ai_risk_reg",
+"AI Act",
+"AI literacy training under Article 4 of the AI Act",
+"R01"
+],
+[
+"ai_risk_reg",
+"Deepfakes",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R03"
+],
+[
+"ai_risk_reg",
+"AI-enabled fraud",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R09"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI-driven cyber attacks",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R09"
+],
+[
+"ai_risk_reg",
+"hallucinations",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R07"
+],
+[
+"gen_ai",
+"AI assistants",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"G06"
+],
+[
+"gen_ai",
+"Microsoft Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+],
+[
+"gen_ai",
+"GitHub Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+],
+[
+"gen_ai",
+"Agentic AI",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"AI agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"autonomous agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"Prompt engineering",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+],
+[
+"gen_ai",
+"retrieval-augmented generation",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+]
+],
+[
+[
+"gen_ai",
+"General-purpose AI models",
+"General-purpose AI models and foundation models",
+"G04"
+],
+[
+"gen_ai",
+"foundation models",
+"General-purpose AI models and foundation models",
+"G04"
+],
+[
+"ai_core",
+"NLP",
+"NLP is used in AI pipelines",
+"C09"
+],
+[
+"ai_core",
+"AI",
+"NLP is used in AI pipelines",
+"C02"
+],
+[
+"ai_core",
+"A.I.",
+"Aviación Antares, A.I.E",
+"C01"
+],
+[
+"ai_core",
+"A.I.",
+"and Naviera Trans Gas, A.I.E",
+"C01"
+]
+],
+[
+[
+"ai_governance",
+"ai policy",
+"The ai policy covers cybersecurity",
+"V07"
+],
+[
+"ai_risk_reg",
+"cybersecurity",
+"The ai policy covers cybersecurity",
+"R08"
+],
+[
+"ai_risk_reg",
+"Creditworthiness",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+],
+[
+"ai_risk_reg",
+"credit scoring",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Robustness (i) of AI models and (ii) discrimination in credit scoring",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"Automated decision-making",
+"Automated decision-making — human oversight — applies to AI",
+"V03"
+],
+[
+"ai_core",
+"AI",
+"Automated decision-making — human oversight — applies to AI",
+"C02"
+],
+[
+"ai_core",
+"Recommender systems",
+"Recommender systems, information extraction and machine translation",
+"C05"
+],
+[
+"ai_core",
+"information extraction",
+"Recommender systems, information extraction and machine translation",
+"C06"
+],
+[
+"ai_core",
+"machine translation",
+"Recommender systems, information extraction and machine translation",
+"C06"
+],
+[
+"ai_core",
+"intelligent systems",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"object recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"image recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"kernel methods",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C04"
+],
+[
+"ai_risk_reg",
+"AI risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"AI-related risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"risks associated with artificial intelligence",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI regulation",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"AI compliance",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"regulation of AI",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"algorithmic bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+],
+[
+"ai_risk_reg",
+"AI bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+],
+[
+"ai_core",
+"artificial intelligence",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C02"
+],
+[
+"ai_core",
+"AI",
+"OurAI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"gen_ai",
+"GenAI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+]
+]
+],
+"case_insensitive": [
+[
+[
+"ai_core",
+"artificial intelligence",
+"We use artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"We use artificial intelligence (AI) to detect fraud",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"AI-based",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"ai_core",
+"AI",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+]
+],
+[
+[
+"gen_ai",
+"Generative AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"GenAI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+]
+],
+[
+[
+"gen_ai",
+"Large language models",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"LLMs",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"ChatGPT",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+],
+[
+"gen_ai",
+"GPT-4o",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+]
+],
+[
+[
+"ai_risk_reg",
+"EU AI Act",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Regulation (EU) 2024/1689",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+]
+],
+[
+[
+"ai_risk_reg",
+"Artificial Intelligence Act",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R01"
+],
+[
+"ai_risk_reg",
+"high-risk AI systems",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R02"
+]
+],
+[
+[
+"ai_core",
+"Machine learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"deep learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"neural networks",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+]
+],
+[
+[
+"ai_core",
+"Supervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"unsupervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"clustering algorithms",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C05"
+]
+],
+[
+[
+"ai_core",
+"Natural language processing",
+"Natural language processing and computer vision; speech recognition",
+"C06"
+],
+[
+"ai_core",
+"computer vision",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+],
+[
+"ai_core",
+"speech recognition",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+]
+],
+[
+[
+"ai_core",
+"chatbot",
+"Our chatbot and virtual assistant answer customer questions",
+"C08"
+]
+],
+[],
+[
+[
+"ai_core",
+"Robo-advisors",
+"Robo-advisors and robo advice gained clients",
+"C10"
+],
+[
+"ai_core",
+"robo advice",
+"Robo-advisors and robo advice gained clients",
+"C10"
+]
+],
+[
+[
+"ai_core",
+"Intelligent automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+],
+[
+"ai_core",
+"cognitive automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+]
+],
+[
+[
+"ai_core",
+"Predictive analytics",
+"Predictive analytics using AI improved collections",
+"C12"
+],
+[
+"ai_core",
+"AI",
+"Predictive analytics using AI improved collections",
+"C02"
+]
+],
+[],
+[
+[
+"ai_governance",
+"Transparency",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_governance",
+"accountability",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_core",
+"AI",
+"Transparency and accountability of AI models are monitored",
+"C02"
+]
+],
+[],
+[
+[
+"ai_governance",
+"Fairness",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"bias",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"algorithmic decision-making",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V03"
+]
+],
+[
+[
+"ai_core",
+"AI",
+"Bias in our lending; AI is used elsewhere",
+"C02"
+]
+],
+[
+[
+"ai_risk_reg",
+"Model risk",
+"Model risk from AI models is managed by the second line",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Model risk from AI models is managed by the second line",
+"C02"
+]
+],
+[],
+[
+[
+"ai_risk_reg",
+"Cybersecurity",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"data protection",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"GDPR",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"C02"
+]
+],
+[
+[
+"ai_risk_reg",
+"cybersecurity",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"responsible AI",
+"The bank adopted responsible AI principles and an AI policy",
+"V01"
+],
+[
+"ai_governance",
+"AI policy",
+"The bank adopted responsible AI principles and an AI policy",
+"V07"
+]
+],
+[
+[
+"ai_governance",
+"Trustworthy AI",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI ethics",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI governance",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V06"
+]
+],
+[
+[
+"ai_governance",
+"Human-in-the-loop",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"explainable AI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"XAI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+]
+],
+[
+[
+"ai_governance",
+"AI literacy",
+"AI literacy training under Article 4 of the AI Act",
+"V02"
+],
+[
+"ai_risk_reg",
+"AI Act",
+"AI literacy training under Article 4 of the AI Act",
+"R01"
+]
+],
+[
+[
+"ai_risk_reg",
+"Deepfakes",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R03"
+],
+[
+"ai_risk_reg",
+"AI-enabled fraud",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R09"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI-driven cyber attacks",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R09"
+],
+[
+"ai_risk_reg",
+"hallucinations",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R07"
+],
+[
+"gen_ai",
+"AI assistants",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"G06"
+]
+],
+[
+[
+"gen_ai",
+"Microsoft Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+],
+[
+"gen_ai",
+"GitHub Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+]
+],
+[
+[
+"gen_ai",
+"Agentic AI",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"AI agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"autonomous agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+]
+],
+[
+[
+"gen_ai",
+"Prompt engineering",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+],
+[
+"gen_ai",
+"retrieval-augmented generation",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+]
+],
+[
+[
+"gen_ai",
+"General-purpose AI models",
+"General-purpose AI models and foundation models",
+"G04"
+],
+[
+"gen_ai",
+"foundation models",
+"General-purpose AI models and foundation models",
+"G04"
+]
+],
+[],
+[
+[
+"ai_core",
+"NLP",
+"NLP is used in AI pipelines",
+"C09"
+],
+[
+"ai_core",
+"AI",
+"NLP is used in AI pipelines",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"A.I.",
+"Aviación Antares, A.I.E",
+"C01"
+],
+[
+"ai_core",
+"A.I.",
+"and Naviera Trans Gas, A.I.E",
+"C01"
+]
+],
+[
+[
+"ai_core",
+"ai",
+"Banca ai sensi dell'articolo, column ai, Ai Weiwei",
+"C02"
+],
+[
+"ai_core",
+"ai",
+"Banca ai sensi dell'articolo, column ai, Ai Weiwei",
+"C02"
+],
+[
+"ai_core",
+"Ai",
+"Banca ai sensi dell'articolo, column ai, Ai Weiwei",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"ai policy",
+"The ai policy covers cybersecurity",
+"V07"
+],
+[
+"ai_risk_reg",
+"cybersecurity",
+"The ai policy covers cybersecurity",
+"R08"
+]
+],
+[
+[
+"ai_risk_reg",
+"Creditworthiness",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+],
+[
+"ai_risk_reg",
+"credit scoring",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+]
+],
+[
+[
+"ai_core",
+"AI",
+"Robustness (i) of AI models and (ii) discrimination in credit scoring",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"Automated decision-making",
+"Automated decision-making — human oversight — applies to AI",
+"V03"
+],
+[
+"ai_core",
+"AI",
+"Automated decision-making — human oversight — applies to AI",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"Recommender systems",
+"Recommender systems, information extraction and machine translation",
+"C05"
+],
+[
+"ai_core",
+"information extraction",
+"Recommender systems, information extraction and machine translation",
+"C06"
+],
+[
+"ai_core",
+"machine translation",
+"Recommender systems, information extraction and machine translation",
+"C06"
+]
+],
+[
+[
+"ai_core",
+"intelligent systems",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"object recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"image recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"kernel methods",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C04"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"AI-related risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"risks associated with artificial intelligence",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI regulation",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"AI compliance",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"regulation of AI",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"algorithmic bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+],
+[
+"ai_risk_reg",
+"AI bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+]
+],
+[
+[
+"ai_core",
+"artificial intelligence",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C02"
+]
+],
+[
+[
+"ai_core",
+"AI",
+"OurAI-based credit models and AI/ML platform went live",
+"C02"
+]
+],
+[
+[
+"gen_ai",
+"GenAI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+]
+],
+[
+[
+"gen_ai",
+"LLMs",
+"Largelanguage models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"ChatGPT",
+"Largelanguage models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+],
+[
+"gen_ai",
+"GPT-4o",
+"Largelanguage models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI Act",
+"TheEU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Regulation (EU) 2024/1689",
+"TheEU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+]
+],
+[
+[
+"ai_core",
+"artificial intelligence",
+"We use artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"We use artificial intelligence (AI) to detect fraud",
+"C02"
+],
+[
+"ai_core",
+"AI-based",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"ai_core",
+"AI",
+"Our AI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"gen_ai",
+"Generative AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"GenAI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"Generative AI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"Large language models",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"LLMs",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G02"
+],
+[
+"gen_ai",
+"ChatGPT",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+],
+[
+"gen_ai",
+"GPT-4o",
+"Large language models (LLMs) such as ChatGPT and GPT-4o",
+"G03"
+]
+],
+[
+[
+"ai_risk_reg",
+"EU AI Act",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Regulation (EU) 2024/1689",
+"The EU AI Act (Regulation (EU) 2024/1689) applies from 2026",
+"R01"
+],
+[
+"ai_risk_reg",
+"Artificial Intelligence Act",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R01"
+],
+[
+"ai_risk_reg",
+"high-risk AI systems",
+"The Artificial Intelligence Act introduces rules for high-risk AI systems",
+"R02"
+],
+[
+"ai_core",
+"Machine learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"deep learning",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"neural networks",
+"Machine learning, deep learning and neural networks support underwriting",
+"C03"
+],
+[
+"ai_core",
+"Supervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"unsupervised learning",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C04"
+],
+[
+"ai_core",
+"clustering algorithms",
+"Supervised learning and unsupervised learning improve clustering algorithms",
+"C05"
+]
+],
+[
+[
+"ai_core",
+"Natural language processing",
+"Natural language processing and computer vision; speech recognition",
+"C06"
+],
+[
+"ai_core",
+"computer vision",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+],
+[
+"ai_core",
+"speech recognition",
+"Natural language processing and computer vision; speech recognition",
+"C07"
+],
+[
+"ai_core",
+"chatbot",
+"Our chatbot and virtual assistant answer customer questions",
+"C08"
+],
+[
+"ai_core",
+"Robo-advisors",
+"Robo-advisors and robo advice gained clients",
+"C10"
+],
+[
+"ai_core",
+"robo advice",
+"Robo-advisors and robo advice gained clients",
+"C10"
+]
+],
+[
+[
+"ai_core",
+"Intelligent automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+],
+[
+"ai_core",
+"cognitive automation",
+"Intelligent automation and cognitive automation reduce costs",
+"C11"
+],
+[
+"ai_core",
+"Predictive analytics",
+"Predictive analytics using AI improved collections",
+"C12"
+],
+[
+"ai_core",
+"AI",
+"Predictive analytics using AI improved collections",
+"C02"
+],
+[
+"ai_governance",
+"Transparency",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_governance",
+"accountability",
+"Transparency and accountability of AI models are monitored",
+"V05"
+],
+[
+"ai_core",
+"AI",
+"Transparency and accountability of AI models are monitored",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"Fairness",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"bias",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V05"
+],
+[
+"ai_governance",
+"algorithmic decision-making",
+"Fairness and bias in algorithmic decision-making are reviewed",
+"V03"
+],
+[
+"ai_core",
+"AI",
+"Bias in our lending; AI is used elsewhere",
+"C02"
+],
+[
+"ai_risk_reg",
+"Model risk",
+"Model risk from AI models is managed by the second line",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Model risk from AI models is managed by the second line",
+"C02"
+]
+],
+[
+[
+"ai_risk_reg",
+"Cybersecurity",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"data protection",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_risk_reg",
+"GDPR",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Cybersecurity, data protection and GDPR compliance for AI tools",
+"C02"
+],
+[
+"ai_risk_reg",
+"cybersecurity",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses",
+"C02"
+],
+[
+"ai_governance",
+"responsible AI",
+"The bank adopted responsible AI principles and an AI policy",
+"V01"
+],
+[
+"ai_governance",
+"AI policy",
+"The bank adopted responsible AI principles and an AI policy",
+"V07"
+]
+],
+[
+[
+"ai_governance",
+"Trustworthy AI",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI ethics",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V01"
+],
+[
+"ai_governance",
+"AI governance",
+"Trustworthy AI and AI ethics guide the AI governance framework",
+"V06"
+],
+[
+"ai_governance",
+"Human-in-the-loop",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"explainable AI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"XAI",
+"Human-in-the-loop controls and explainable AI (XAI) are required",
+"V04"
+],
+[
+"ai_governance",
+"AI literacy",
+"AI literacy training under Article 4 of the AI Act",
+"V02"
+],
+[
+"ai_risk_reg",
+"AI Act",
+"AI literacy training under Article 4 of the AI Act",
+"R01"
+],
+[
+"ai_risk_reg",
+"Deepfakes",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R03"
+],
+[
+"ai_risk_reg",
+"AI-enabled fraud",
+"Deepfakes and AI-enabled fraud are rising threats",
+"R09"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI-driven cyber attacks",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R09"
+],
+[
+"ai_risk_reg",
+"hallucinations",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"R07"
+],
+[
+"gen_ai",
+"AI assistants",
+"AI-driven cyber attacks and hallucinations of AI assistants",
+"G06"
+],
+[
+"gen_ai",
+"Microsoft Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+],
+[
+"gen_ai",
+"GitHub Copilot",
+"Microsoft Copilot and GitHub Copilot were rolled out",
+"G06"
+],
+[
+"gen_ai",
+"Agentic AI",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"AI agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"autonomous agents",
+"Agentic AI and AI agents; autonomous agents",
+"G05"
+],
+[
+"gen_ai",
+"Prompt engineering",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+],
+[
+"gen_ai",
+"retrieval-augmented generation",
+"Prompt engineering and retrieval-augmented generation",
+"G07"
+]
+],
+[
+[
+"gen_ai",
+"General-purpose AI models",
+"General-purpose AI models and foundation models",
+"G04"
+],
+[
+"gen_ai",
+"foundation models",
+"General-purpose AI models and foundation models",
+"G04"
+],
+[
+"ai_core",
+"NLP",
+"NLP is used in AI pipelines",
+"C09"
+],
+[
+"ai_core",
+"AI",
+"NLP is used in AI pipelines",
+"C02"
+],
+[
+"ai_core",
+"A.I.",
+"Aviación Antares, A.I.E",
+"C01"
+],
+[
+"ai_core",
+"A.I.",
+"and Naviera Trans Gas, A.I.E",
+"C01"
+]
+],
+[
+[
+"ai_core",
+"ai",
+"Banca ai sensi dell'articolo, column ai, Ai Weiwei",
+"C02"
+],
+[
+"ai_core",
+"ai",
+"Banca ai sensi dell'articolo, column ai, Ai Weiwei",
+"C02"
+],
+[
+"ai_core",
+"Ai",
+"Banca ai sensi dell'articolo, column ai, Ai Weiwei",
+"C02"
+],
+[
+"ai_governance",
+"ai policy",
+"The ai policy covers cybersecurity",
+"V07"
+],
+[
+"ai_risk_reg",
+"cybersecurity",
+"The ai policy covers cybersecurity",
+"R08"
+],
+[
+"ai_risk_reg",
+"Creditworthiness",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+],
+[
+"ai_risk_reg",
+"credit scoring",
+"Creditworthiness assessment and credit scoring with algorithms",
+"R08"
+],
+[
+"ai_core",
+"AI",
+"Robustness (i) of AI models and (ii) discrimination in credit scoring",
+"C02"
+]
+],
+[
+[
+"ai_governance",
+"Automated decision-making",
+"Automated decision-making — human oversight — applies to AI",
+"V03"
+],
+[
+"ai_core",
+"AI",
+"Automated decision-making — human oversight — applies to AI",
+"C02"
+],
+[
+"ai_core",
+"Recommender systems",
+"Recommender systems, information extraction and machine translation",
+"C05"
+],
+[
+"ai_core",
+"information extraction",
+"Recommender systems, information extraction and machine translation",
+"C06"
+],
+[
+"ai_core",
+"machine translation",
+"Recommender systems, information extraction and machine translation",
+"C06"
+],
+[
+"ai_core",
+"intelligent systems",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"object recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"image recognition",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C07"
+],
+[
+"ai_core",
+"kernel methods",
+"intelligent systems, object recognition, image recognition; kernel methods",
+"C04"
+],
+[
+"ai_risk_reg",
+"AI risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"AI-related risks",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+],
+[
+"ai_risk_reg",
+"risks associated with artificial intelligence",
+"AI risks and AI-related risks, risks associated with artificial intelligence",
+"R04"
+]
+],
+[
+[
+"ai_risk_reg",
+"AI regulation",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"AI compliance",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"regulation of AI",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R05"
+],
+[
+"ai_risk_reg",
+"algorithmic bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+],
+[
+"ai_risk_reg",
+"AI bias",
+"AI regulation, AI compliance and regulation of AI; algorithmic bias and AI bias",
+"R06"
+],
+[
+"ai_core",
+"artificial intelligence",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C01"
+],
+[
+"ai_core",
+"AI",
+"Weuse artificial intelligence (AI) to detect fraud",
+"C02"
+],
+[
+"ai_core",
+"AI",
+"OurAI-based credit models and AI/ML platform went live",
+"C02"
+],
+[
+"gen_ai",
+"GenAI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+],
+[
+"gen_ai",
+"gen AI",
+"GenerativeAI and GenAI pilots, including gen AI tools",
+"G01"
+]
+]
+]
+}

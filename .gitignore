@@ -1,0 +1,8 @@
+data/interim/
+data/raw/reports/
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+data/raw/bloomberg/
+data/processed/
+.pytest_cache/

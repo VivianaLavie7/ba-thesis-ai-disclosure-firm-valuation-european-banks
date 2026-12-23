@@ -1,0 +1,127 @@
+bank,file,page,term_id,keyword,category,context
+BANKA,BANKA_AR2025.xhtml,1,C01,artificial intelligence,ai_core,We use artificial intelligence (AI) to detect fraud
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,We use artificial intelligence (AI) to detect fraud
+BANKA,BANKA_AR2025.xhtml,1,C02,AI-based,ai_core,Consolidated report Our AI-based credit models and AI/ML platform went live
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Our AI-based credit models and AI/ML platform went live
+BANKA,BANKA_AR2025.xhtml,1,G01,Generative AI,gen_ai,"Consolidated report Generative AI and GenAI pilots, including gen AI tools"
+BANKA,BANKA_AR2025.xhtml,1,G01,GenAI,gen_ai,"Consolidated report Generative AI and GenAI pilots, including gen AI tools"
+BANKA,BANKA_AR2025.xhtml,1,G01,gen AI,gen_ai,"Consolidated report Generative AI and GenAI pilots, including gen AI tools"
+BANKA,BANKA_AR2025.xhtml,1,G02,Large language models,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+BANKA,BANKA_AR2025.xhtml,1,G02,LLMs,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+BANKA,BANKA_AR2025.xhtml,1,G03,ChatGPT,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+BANKA,BANKA_AR2025.xhtml,1,G03,GPT-4o,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+BANKA,BANKA_AR2025.xhtml,1,R01,EU AI Act,ai_risk_reg,Consolidated report The EU AI Act (Regulation (EU) 2024/1689) applies from 2026
+BANKA,BANKA_AR2025.xhtml,1,R01,Regulation (EU) 2024/1689,ai_risk_reg,Consolidated report The EU AI Act (Regulation (EU) 2024/1689) applies from 2026
+BANKA,BANKA_AR2025.xhtml,1,R01,Artificial Intelligence Act,ai_risk_reg,Consolidated report The Artificial Intelligence Act introduces rules for high-risk AI systems
+BANKA,BANKA_AR2025.xhtml,1,R02,high-risk AI systems,ai_risk_reg,Consolidated report The Artificial Intelligence Act introduces rules for high-risk AI systems
+BANKA,BANKA_AR2025.xhtml,1,C03,Machine learning,ai_core,"Consolidated report Machine learning, deep learning and neural networks support underwriting"
+BANKA,BANKA_AR2025.xhtml,1,C03,deep learning,ai_core,"Consolidated report Machine learning, deep learning and neural networks support underwriting"
+BANKA,BANKA_AR2025.xhtml,1,C03,neural networks,ai_core,"Consolidated report Machine learning, deep learning and neural networks support underwriting"
+BANKA,BANKA_AR2025.xhtml,1,C04,Supervised learning,ai_core,Consolidated report Supervised learning and unsupervised learning improve clustering algorithms
+BANKA,BANKA_AR2025.xhtml,1,C04,unsupervised learning,ai_core,Consolidated report Supervised learning and unsupervised learning improve clustering algorithms
+BANKA,BANKA_AR2025.xhtml,1,C05,clustering algorithms,ai_core,Consolidated report Supervised learning and unsupervised learning improve clustering algorithms
+BANKA,BANKA_AR2025.xhtml,1,C06,Natural language processing,ai_core,Consolidated report Natural language processing and computer vision; speech recognition
+BANKA,BANKA_AR2025.xhtml,1,C07,computer vision,ai_core,Consolidated report Natural language processing and computer vision; speech recognition
+BANKA,BANKA_AR2025.xhtml,1,C07,speech recognition,ai_core,Consolidated report Natural language processing and computer vision; speech recognition
+BANKA,BANKA_AR2025.xhtml,1,C08,chatbot,ai_core,Consolidated report Our chatbot and virtual assistant answer customer questions
+BANKA,BANKA_AR2025.xhtml,1,C10,Robo-advisors,ai_core,Consolidated report Robo-advisors and robo advice gained clients
+BANKA,BANKA_AR2025.xhtml,1,C10,robo advice,ai_core,Consolidated report Robo-advisors and robo advice gained clients
+BANKA,BANKA_AR2025.xhtml,1,C11,Intelligent automation,ai_core,Consolidated report Intelligent automation and cognitive automation reduce costs
+BANKA,BANKA_AR2025.xhtml,1,C11,cognitive automation,ai_core,Consolidated report Intelligent automation and cognitive automation reduce costs
+BANKA,BANKA_AR2025.xhtml,1,C12,Predictive analytics,ai_core,Consolidated report Predictive analytics using AI improved collections
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Predictive analytics using AI improved collections
+BANKA,BANKA_AR2025.xhtml,1,V05,Transparency,ai_governance,Consolidated report Transparency and accountability of AI models are monitored
+BANKA,BANKA_AR2025.xhtml,1,V05,accountability,ai_governance,Consolidated report Transparency and accountability of AI models are monitored
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Transparency and accountability of AI models are monitored
+BANKA,BANKA_AR2025.xhtml,1,V05,Fairness,ai_governance,Consolidated report Fairness and bias in algorithmic decision-making are reviewed
+BANKA,BANKA_AR2025.xhtml,1,V05,bias,ai_governance,Consolidated report Fairness and bias in algorithmic decision-making are reviewed
+BANKA,BANKA_AR2025.xhtml,1,V03,algorithmic decision-making,ai_governance,Consolidated report Fairness and bias in algorithmic decision-making are reviewed
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Bias in our lending; AI is used elsewhere
+BANKA,BANKA_AR2025.xhtml,1,R08,Model risk,ai_risk_reg,Consolidated report Model risk from AI models is managed by the second line
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Model risk from AI models is managed by the second line
+BANKA,BANKA_AR2025.xhtml,1,R08,Cybersecurity,ai_risk_reg,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+BANKA,BANKA_AR2025.xhtml,1,R08,data protection,ai_risk_reg,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+BANKA,BANKA_AR2025.xhtml,1,R08,GDPR,ai_risk_reg,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+BANKA,BANKA_AR2025.xhtml,1,R08,cybersecurity,ai_risk_reg,"Consolidated report Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses"
+BANKA,BANKA_AR2025.xhtml,1,C02,AI,ai_core,"Consolidated report Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses"
+BANKA,BANKA_AR2025.xhtml,1,V01,responsible AI,ai_governance,Consolidated report The bank adopted responsible AI principles and an AI policy
+BANKA,BANKA_AR2025.xhtml,1,V07,AI policy,ai_governance,Consolidated report The bank adopted responsible AI principles and an AI policy
+BANKA,BANKA_AR2025.xhtml,1,V01,Trustworthy AI,ai_governance,Consolidated report Trustworthy AI and AI ethics guide the AI governance framework
+BANKA,BANKA_AR2025.xhtml,1,V01,AI ethics,ai_governance,Consolidated report Trustworthy AI and AI ethics guide the AI governance framework
+BANKA,BANKA_AR2025.xhtml,1,V06,AI governance,ai_governance,Consolidated report Trustworthy AI and AI ethics guide the AI governance framework
+BANKA,BANKA_AR2025.xhtml,1,V04,Human-in-the-loop,ai_governance,Consolidated report Human-in-the-loop controls and explainable AI (XAI) are required
+BANKA,BANKA_AR2025.xhtml,1,V04,explainable AI,ai_governance,Consolidated report Human-in-the-loop controls and explainable AI (XAI) are required
+BANKA,BANKA_AR2025.xhtml,1,V04,XAI,ai_governance,Consolidated report Human-in-the-loop controls and explainable AI (XAI) are required
+BANKA,BANKA_AR2025.xhtml,1,V02,AI literacy,ai_governance,Consolidated report AI literacy training under Article 4 of the AI Act
+BANKA,BANKA_AR2025.xhtml,1,R01,AI Act,ai_risk_reg,Consolidated report AI literacy training under Article 4 of the AI Act
+BANKA,BANKA_AR2025.xhtml,1,R03,Deepfakes,ai_risk_reg,Consolidated report Deepfakes and AI-enabled fraud are rising threats
+BANKA,BANKA_AR2025.xhtml,1,R09,AI-enabled fraud,ai_risk_reg,Consolidated report Deepfakes and AI-enabled fraud are rising threats
+BANKA,BANKA_AR2025.xhtml,1,R09,AI-driven cyber attacks,ai_risk_reg,Consolidated report AI-driven cyber attacks and hallucinations of AI assistants
+BANKA,BANKA_AR2025.xhtml,1,R07,hallucinations,ai_risk_reg,Consolidated report AI-driven cyber attacks and hallucinations of AI assistants
+BANKA,BANKA_AR2025.xhtml,1,G06,AI assistants,gen_ai,Consolidated report AI-driven cyber attacks and hallucinations of AI assistants
+BANKA,BANKA_AR2025.xhtml,1,G06,Microsoft Copilot,gen_ai,Consolidated report Microsoft Copilot and GitHub Copilot were rolled out
+BANKA,BANKA_AR2025.xhtml,1,G06,GitHub Copilot,gen_ai,Consolidated report Microsoft Copilot and GitHub Copilot were rolled out
+TLVRO,TLVRO_AR2025.xhtml,1,C01,artificial intelligence,ai_core,We use artificial intelligence (AI) to detect fraud
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,We use artificial intelligence (AI) to detect fraud
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI-based,ai_core,Consolidated report Our AI-based credit models and AI/ML platform went live
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Our AI-based credit models and AI/ML platform went live
+TLVRO,TLVRO_AR2025.xhtml,1,G01,Generative AI,gen_ai,"Consolidated report Generative AI and GenAI pilots, including gen AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,G01,GenAI,gen_ai,"Consolidated report Generative AI and GenAI pilots, including gen AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,G01,gen AI,gen_ai,"Consolidated report Generative AI and GenAI pilots, including gen AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,G02,Large language models,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+TLVRO,TLVRO_AR2025.xhtml,1,G02,LLMs,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+TLVRO,TLVRO_AR2025.xhtml,1,G03,ChatGPT,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+TLVRO,TLVRO_AR2025.xhtml,1,G03,GPT-4o,gen_ai,Consolidated report Large language models (LLMs) such as ChatGPT and GPT-4o
+TLVRO,TLVRO_AR2025.xhtml,1,R01,EU AI Act,ai_risk_reg,Consolidated report The EU AI Act (Regulation (EU) 2024/1689) applies from 2026
+TLVRO,TLVRO_AR2025.xhtml,1,R01,Regulation (EU) 2024/1689,ai_risk_reg,Consolidated report The EU AI Act (Regulation (EU) 2024/1689) applies from 2026
+TLVRO,TLVRO_AR2025.xhtml,1,R01,Artificial Intelligence Act,ai_risk_reg,Consolidated report The Artificial Intelligence Act introduces rules for high-risk AI systems
+TLVRO,TLVRO_AR2025.xhtml,1,R02,high-risk AI systems,ai_risk_reg,Consolidated report The Artificial Intelligence Act introduces rules for high-risk AI systems
+TLVRO,TLVRO_AR2025.xhtml,1,C03,Machine learning,ai_core,"Consolidated report Machine learning, deep learning and neural networks support underwriting"
+TLVRO,TLVRO_AR2025.xhtml,1,C03,deep learning,ai_core,"Consolidated report Machine learning, deep learning and neural networks support underwriting"
+TLVRO,TLVRO_AR2025.xhtml,1,C03,neural networks,ai_core,"Consolidated report Machine learning, deep learning and neural networks support underwriting"
+TLVRO,TLVRO_AR2025.xhtml,1,C04,Supervised learning,ai_core,Consolidated report Supervised learning and unsupervised learning improve clustering algorithms
+TLVRO,TLVRO_AR2025.xhtml,1,C04,unsupervised learning,ai_core,Consolidated report Supervised learning and unsupervised learning improve clustering algorithms
+TLVRO,TLVRO_AR2025.xhtml,1,C05,clustering algorithms,ai_core,Consolidated report Supervised learning and unsupervised learning improve clustering algorithms
+TLVRO,TLVRO_AR2025.xhtml,1,C06,Natural language processing,ai_core,Consolidated report Natural language processing and computer vision; speech recognition
+TLVRO,TLVRO_AR2025.xhtml,1,C07,computer vision,ai_core,Consolidated report Natural language processing and computer vision; speech recognition
+TLVRO,TLVRO_AR2025.xhtml,1,C07,speech recognition,ai_core,Consolidated report Natural language processing and computer vision; speech recognition
+TLVRO,TLVRO_AR2025.xhtml,1,C08,chatbot,ai_core,Consolidated report Our chatbot and virtual assistant answer customer questions
+TLVRO,TLVRO_AR2025.xhtml,1,C10,Robo-advisors,ai_core,Consolidated report Robo-advisors and robo advice gained clients
+TLVRO,TLVRO_AR2025.xhtml,1,C10,robo advice,ai_core,Consolidated report Robo-advisors and robo advice gained clients
+TLVRO,TLVRO_AR2025.xhtml,1,C11,Intelligent automation,ai_core,Consolidated report Intelligent automation and cognitive automation reduce costs
+TLVRO,TLVRO_AR2025.xhtml,1,C11,cognitive automation,ai_core,Consolidated report Intelligent automation and cognitive automation reduce costs
+TLVRO,TLVRO_AR2025.xhtml,1,C12,Predictive analytics,ai_core,Consolidated report Predictive analytics using AI improved collections
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Predictive analytics using AI improved collections
+TLVRO,TLVRO_AR2025.xhtml,1,V05,Transparency,ai_governance,Consolidated report Transparency and accountability of AI models are monitored
+TLVRO,TLVRO_AR2025.xhtml,1,V05,accountability,ai_governance,Consolidated report Transparency and accountability of AI models are monitored
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Transparency and accountability of AI models are monitored
+TLVRO,TLVRO_AR2025.xhtml,1,V05,Fairness,ai_governance,Consolidated report Fairness and bias in algorithmic decision-making are reviewed
+TLVRO,TLVRO_AR2025.xhtml,1,V05,bias,ai_governance,Consolidated report Fairness and bias in algorithmic decision-making are reviewed
+TLVRO,TLVRO_AR2025.xhtml,1,V03,algorithmic decision-making,ai_governance,Consolidated report Fairness and bias in algorithmic decision-making are reviewed
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Bias in our lending; AI is used elsewhere
+TLVRO,TLVRO_AR2025.xhtml,1,R08,Model risk,ai_risk_reg,Consolidated report Model risk from AI models is managed by the second line
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,Consolidated report Model risk from AI models is managed by the second line
+TLVRO,TLVRO_AR2025.xhtml,1,R08,Cybersecurity,ai_risk_reg,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,R08,data protection,ai_risk_reg,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,R08,GDPR,ai_risk_reg,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,"Consolidated report Cybersecurity, data protection and GDPR compliance for AI tools"
+TLVRO,TLVRO_AR2025.xhtml,1,R08,cybersecurity,ai_risk_reg,"Consolidated report Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses"
+TLVRO,TLVRO_AR2025.xhtml,1,C02,AI,ai_core,"Consolidated report Programmes in cybersecurity, AML/CTF, responsible banking, ESG, AI and compliance courses"
+TLVRO,TLVRO_AR2025.xhtml,1,V01,responsible AI,ai_governance,Consolidated report The bank adopted responsible AI principles and an AI policy
+TLVRO,TLVRO_AR2025.xhtml,1,V07,AI policy,ai_governance,Consolidated report The bank adopted responsible AI principles and an AI policy
+TLVRO,TLVRO_AR2025.xhtml,1,V01,Trustworthy AI,ai_governance,Consolidated report Trustworthy AI and AI ethics guide the AI governance framework
+TLVRO,TLVRO_AR2025.xhtml,1,V01,AI ethics,ai_governance,Consolidated report Trustworthy AI and AI ethics guide the AI governance framework
+TLVRO,TLVRO_AR2025.xhtml,1,V06,AI governance,ai_governance,Consolidated report Trustworthy AI and AI ethics guide the AI governance framework
+TLVRO,TLVRO_AR2025.xhtml,1,V04,Human-in-the-loop,ai_governance,Consolidated report Human-in-the-loop controls and explainable AI (XAI) are required
+TLVRO,TLVRO_AR2025.xhtml,1,V04,explainable AI,ai_governance,Consolidated report Human-in-the-loop controls and explainable AI (XAI) are required
+TLVRO,TLVRO_AR2025.xhtml,1,V04,XAI,ai_governance,Consolidated report Human-in-the-loop controls and explainable AI (XAI) are required
+TLVRO,TLVRO_AR2025.xhtml,1,V02,AI literacy,ai_governance,Consolidated report AI literacy training under Article 4 of the AI Act
+TLVRO,TLVRO_AR2025.xhtml,1,R01,AI Act,ai_risk_reg,Consolidated report AI literacy training under Article 4 of the AI Act
+TLVRO,TLVRO_AR2025.xhtml,1,R03,Deepfakes,ai_risk_reg,Consolidated report Deepfakes and AI-enabled fraud are rising threats
+TLVRO,TLVRO_AR2025.xhtml,1,R09,AI-enabled fraud,ai_risk_reg,Consolidated report Deepfakes and AI-enabled fraud are rising threats
+TLVRO,TLVRO_AR2025.xhtml,1,R09,AI-driven cyber attacks,ai_risk_reg,Consolidated report AI-driven cyber attacks and hallucinations of AI assistants
+TLVRO,TLVRO_AR2025.xhtml,1,R07,hallucinations,ai_risk_reg,Consolidated report AI-driven cyber attacks and hallucinations of AI assistants
+TLVRO,TLVRO_AR2025.xhtml,1,G06,AI assistants,gen_ai,Consolidated report AI-driven cyber attacks and hallucinations of AI assistants
+TLVRO,TLVRO_AR2025.xhtml,1,G06,Microsoft Copilot,gen_ai,Consolidated report Microsoft Copilot and GitHub Copilot were rolled out
+TLVRO,TLVRO_AR2025.xhtml,1,G06,GitHub Copilot,gen_ai,Consolidated report Microsoft Copilot and GitHub Copilot were rolled out

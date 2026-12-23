@@ -1,0 +1,19 @@
+[project]
+name = "aidi"
+version = "1.0.0"
+description = "AI Disclosure Index and valuation of European banks (BSc thesis replication package)"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.jupytext]
+formats = "ipynb,py:percent"

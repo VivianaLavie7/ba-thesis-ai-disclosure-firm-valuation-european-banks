@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "AI Disclosure and Firm Valuation: Evidence from European Banks – Replication Package"
+authors:
+  - family-names: Littig
+    given-names: Viviana
+    affiliation: Frankfurt School of Finance & Management
+version: 1.0
+date-released: 2026-12-22
+repository-code: "https://github.com/VivianaLavie7/ba-thesis-ai-disclosure-firm-valuation-european-banks"
+license: MIT

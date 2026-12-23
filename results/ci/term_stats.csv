@@ -1,0 +1,36 @@
+term_id,category,pattern,context_rule,basis,hits,banks,kept
+C01,ai_core,artificial intelligence|A\.I\.,0,D,923.0,83.0,True
+C02,ai_core,AI(-(based|driven|powered|enabled|supported))?|AI/ML,0,D,2328.0,84.0,True
+C03,ai_core,machine[- ]learning|deep learning|neural networks?|neutral networks?,0,D,103.0,40.0,True
+C04,ai_core,(supervised|unsupervised) learning|support vector machines?|kernel methods?|dimensionality reduction,0,D,0.0,0.0,True
+C05,ai_core,classification algorithms?|clustering algorithms?|recommender systems?,0,D,1.0,1.0,True
+C06,ai_core,natural language processing|computational linguistics?|machine translation|information extraction,0,D,4.0,3.0,True
+C07,ai_core,computer vision|(image|object|speech) recognition|intelligent systems?,0,D,2.0,2.0,True
+C08,ai_core,chatbots?,0,D,84.0,32.0,True
+C09,ai_core,NLP|ML models?,1,I,2.0,1.0,False
+C10,ai_core,robo[- ]advi(sor|ser|ce|sory)s?,0,I,4.0,3.0,True
+C11,ai_core,intelligent automation|cognitive automation,0,I,7.0,7.0,True
+C12,ai_core,predictive (analytics|model(l)?ing)|advanced analytics|virtual assistants?|digital assistants?,1,I,49.0,23.0,True
+G01,gen_ai,generative (AI|artificial intelligence)|GenAI|gen AI,0,D,347.0,49.0,True
+G02,gen_ai,large language models?|LLMs?,0,D,23.0,14.0,True
+G03,gen_ai,ChatGPT|GPT-?[3-5]o?,0,D,4.0,2.0,True
+G04,gen_ai,general[- ]purpose AI( models?| systems?)?|foundation models?,0,D,7.0,4.0,True
+G05,gen_ai,agentic AI|AI agents?|autonomous agents?,0,I,61.0,24.0,True
+G06,gen_ai,(Microsoft |GitHub |M365 )?Copilot|AI assistants?|AI copilots?,0,I,88.0,34.0,True
+G07,gen_ai,prompt engineering|retrieval[- ]augmented generation,0,I,1.0,1.0,False
+V01,ai_governance,trustworthy AI|responsible AI|ethical AI|AI ethics|ethics of (AI|artificial intelligence),0,D,61.0,25.0,True
+V02,ai_governance,AI literacy,0,D,17.0,11.0,True
+V03,ai_governance,automated decision[- ]making|algorithmic decision[- ]making,0,D,12.0,9.0,True
+V04,ai_governance,human[- ]in[- ]the[- ]loop|explainable AI|XAI,0,D,4.0,2.0,True
+V05,ai_governance,human oversight|human agency|explainability|interpretability|transparency|accountability|fairness|bias,1,D,72.0,25.0,True
+V06,ai_governance,AI governance|governance of (AI|artificial intelligence),0,D,36.0,20.0,True
+V07,ai_governance,AI (principles|polic(y|ies)|framework|strategy|committee|board|council|office|upskilling|inventory|use case register),0,I,47.0,20.0,True
+R01,ai_risk_reg,(EU )?AI Act|Artificial Intelligence Act|Regulation \(EU\) 2024/1689,0,D,100.0,34.0,True
+R02,ai_risk_reg,high[- ]risk AI( systems?)?|prohibited AI practices?,0,D,13.0,8.0,True
+R03,ai_risk_reg,deep[- ]?fakes?,0,D,23.0,12.0,True
+R04,ai_risk_reg,AI[- ]related risks?|AI risks?|risks? (of|from|related to|associated with) (AI|artificial intelligence),0,D,74.0,20.0,True
+R05,ai_risk_reg,AI regulations?|AI compliance|regulation of (AI|artificial intelligence),0,D,12.0,8.0,True
+R06,ai_risk_reg,algorithmic bias|AI bias,0,D,4.0,4.0,True
+R07,ai_risk_reg,hallucinations?|confabulations?,0,D,4.0,2.0,True
+R08,ai_risk_reg,model risk|model validation|creditworthiness|credit scoring|robustness|cybersecurity|discrimination|data protection|GDPR,1,D,229.0,50.0,True
+R09,ai_risk_reg,AI[- ](enabled|driven|powered) (fraud|cyber[- ]?attacks?|cyber threats?|scams?),0,I,2.0,2.0,False
