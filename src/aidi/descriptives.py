@@ -97,6 +97,12 @@ def term_frequencies(hits, top=15):
     return g
 
 
+def exact_density(hits, words):
+    """Hits per 10,000 words from the integer counts. Displayed values are rounded once from this figure;
+    the stored index has three decimals, so rounding it again can shift the second decimal by 0.01."""
+    return 1e4 * hits / words
+
+
 def bank_list(d):
     """Appendix B: banks with the report used, publication date, words and AIDI."""
     names = pd.read_csv(META_DIR / "bank_names.csv").set_index("bloomberg_name").display_name
@@ -119,7 +125,7 @@ def bank_list(d):
             document=fmt + (", narrative report only" if r.narrative_only else ""),
             fy_end=p.fiscal_year_end.iloc[0] if len(p) else "",
             published=p.publication_or_approval_date.iloc[0] if len(p) else "",
-            words=int(r.words), aidi=round(r.AIDI, 2),
+            words=int(r.words), aidi=round(exact_density(r.hits, r.words), 2),
             source_url="; ".join(url[f] for f in files if url.get(f)) or link.get(r.ticker, "")))
     t = pd.DataFrame(rows)
     t.index = range(1, len(t) + 1)

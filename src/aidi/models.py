@@ -93,7 +93,7 @@ def robustness_specs(d):
         ("ln(1+hits) + ln(words) (raw count)", f"pb ~ ln_hits + ln_words + {CTRL} + C(country)", d),
         ("Region FE instead of country FE", f"pb ~ AIDI + {CTRL} + C(region)", d),
         ('AIDI case-insensitive ("AI" any case)', f"pb ~ AIDI_ci + {CTRL} + C(country)", d),
-        ("DV: own P/B (MC / CE)", f"pb_calc ~ AIDI + {CTRL} + C(country)", d),
+        ("Dependent variable own P/B", f"pb_calc ~ AIDI + {CTRL} + C(country)", d),
         ("Gov/Risk dummy (any hit)", f"pb ~ D_opportunities + has_ai_gov + {CTRL} + C(country)", d),
     ]
 

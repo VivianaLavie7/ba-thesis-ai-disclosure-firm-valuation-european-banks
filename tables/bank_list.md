@@ -3,12 +3,12 @@
 |   No. | Bank                                   | Country        | Report   | Published / approved   |   Words |   AIDI |
 |------:|:---------------------------------------|:---------------|:---------|:-----------------------|--------:|-------:|
 |     1 | Addiko Bank AG                         | Austria        | PDF      | 2026-02-20             | 109,614 |   0.18 |
-|     2 | Bawag Group AG                         | Austria        | PDF      | 2026-02-25             | 137,161 |   1.31 |
+|     2 | BAWAG Group AG                         | Austria        | PDF      | 2026-02-25             | 137,161 |   1.31 |
 |     3 | Erste Group Bank AG                    | Austria        | PDF      | 2026-02-25             | 200,158 |   3.90 |
 |     4 | Raiffeisen Bank International AG       | Austria        | ESEF     | 2026-02-17             | 296,944 |   2.76 |
 |     5 | KBC Group NV                           | Belgium        | ESEF     | 2026-03-31             | 246,009 |   2.72 |
 |     6 | Barclays plc                           | United Kingdom | PDF      | 2026-02-09             | 286,155 |   9.61 |
-|     7 | Close Brothers Group plc               | United Kingdom | ESEF     | 2025-09-30             | 199,595 |   2.31 |
+|     7 | Close Brothers Group plc               | United Kingdom | ESEF     | 2025-09-30             | 199,595 |   2.30 |
 |     8 | HSBC Holdings plc                      | United Kingdom | PDF      | 2026-02-25             | 248,089 |   4.39 |
 |     9 | Lion Finance Group plc                 | United Kingdom | PDF      | 2026-03-24             | 166,640 |   4.74 |
 |    10 | Lloyds Banking Group plc               | United Kingdom | ESEF     | 2026-02-13             | 196,648 |   3.66 |
@@ -39,13 +39,13 @@
 |    35 | Eurobank SA                            | Greece         | PDF      | 2026-03-06             | 351,109 |   1.91 |
 |    36 | National Bank of Greece                | Greece         | PDF      | 2026-03-02             | 250,019 |   4.16 |
 |    37 | Optima Bank SA                         | Greece         | PDF      | 2026-03-03             | 144,018 |   0.49 |
-|    38 | Piraeus Bank SA                        | Greece         | PDF      | 2026-02-27             | 255,759 |   2.77 |
+|    38 | Piraeus Bank SA                        | Greece         | PDF      | 2026-02-27             | 255,759 |   2.78 |
 |    39 | OTP Bank Nyrt.                         | Hungary        | PDF      | 2026-04-17             | 249,211 |   0.60 |
-|    40 | Arion banki hf.                        | Iceland        | ESEF     | 2026-02-18             | 129,477 |   0.69 |
+|    40 | Arion banki hf.                        | Iceland        | ESEF     | 2026-02-18             | 129,477 |   0.70 |
 |    41 | Íslandsbanki hf.                       | Iceland        | ESEF     | 2026-02-12             |  71,521 |   5.45 |
 |    42 | AIB Group plc                          | Ireland        | ESEF     | 2026-03-03             | 212,000 |   5.94 |
 |    43 | Bank of Ireland Group plc              | Ireland        | PDF      | 2026-02-27             | 239,918 |   1.92 |
-|    44 | Permanent TSB Group Holdings plc       | Ireland        | ESEF     | 2026-03-04             |  74,918 |   1.73 |
+|    44 | Permanent TSB Group Holdings plc       | Ireland        | ESEF     | 2026-03-04             |  74,918 |   1.74 |
 |    45 | Banca Monte dei Paschi di Siena        | Italy          | PDF      | 2026-03-24             | 523,368 |   0.97 |
 |    46 | Banca Sella SpA                        | Italy          | PDF      | 2026-04-13             | 108,190 |   1.48 |
 |    47 | Banco BPM SpA                          | Italy          | PDF      | 2026-03-18             | 390,395 |   1.43 |
@@ -81,13 +81,13 @@
 |    77 | Banco de Sabadell SA                   | Spain          | PDF      | 2026-02-20             | 276,070 |   0.87 |
 |    78 | Banco Santander SA                     | Spain          | PDF      | 2026-02-24             | 437,472 |   4.21 |
 |    79 | Bankinter SA                           | Spain          | PDF      | 2026-02-19             | 192,163 |   0.94 |
-|    80 | Caixabank SA                           | Spain          | PDF      | 2026-02-19             | 312,497 |   5.06 |
+|    80 | CaixaBank SA                           | Spain          | PDF      | 2026-02-19             | 312,497 |   5.06 |
 |    81 | Unicaja Banco SA                       | Spain          | PDF      | 2026-02-26             | 365,073 |   1.07 |
 |    82 | NOBA Bank Group AB                     | Sweden         | PDF      | 2026-04-16             | 103,545 |   0.97 |
 |    83 | Norion Bank AB                         | Sweden         | PDF      | 2026-04-09             |  49,010 |   0.00 |
 |    84 | Skandinaviska Enskilda Banken (SEB)    | Sweden         | PDF      | 2026-03-03             | 174,727 |   2.98 |
 |    85 | Svenska Handelsbanken                  | Sweden         | PDF      | 2026-02-25             | 167,255 |   0.12 |
-|    86 | Swedbank AB                            | Sweden         | PDF      | 2026-02-19             | 177,222 |   1.19 |
+|    86 | Swedbank AB                            | Sweden         | PDF      | 2026-02-19             | 177,222 |   1.18 |
 |    87 | Banque Cantonale de Genève             | Switzerland    | PDF      | 2026-03-12             |  42,118 |   0.47 |
 |    88 | Banque Cantonale Vaudoise              | Switzerland    | PDF      | 2026-03-26             |  72,835 |   0.69 |
 |    89 | Cembra Money Bank AG                   | Switzerland    | PDF      | 2026-03-18             |  97,062 |   1.85 |

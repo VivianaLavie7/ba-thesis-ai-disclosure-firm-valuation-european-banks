@@ -1,11 +1,11 @@
 no,bank,country,document,fy_end,published,words,aidi,source_url
 1,Addiko Bank AG,Austria,PDF,2025-12-31,2026-02-20,109614,0.18,https://www.addiko.com/static/uploads/Addiko-Bank-AG-Konzernabschluss-2025-EN-1.pdf
-2,Bawag Group AG,Austria,PDF,2025-12-31,2026-02-25,137161,1.31,https://www.bawaggroup.com/resource/blob/137220/d580d768d98aa70632d39de9e89266d6/annual-report-2025-data.pdf
+2,BAWAG Group AG,Austria,PDF,2025-12-31,2026-02-25,137161,1.31,https://www.bawaggroup.com/resource/blob/137220/d580d768d98aa70632d39de9e89266d6/annual-report-2025-data.pdf
 3,Erste Group Bank AG,Austria,PDF,2025-12-31,2026-02-25,200158,3.9,https://bet.hu/newkibdata/129483009/AR2025_FINAL_en.pdf
 4,Raiffeisen Bank International AG,Austria,ESEF (xhtml),2025-12-31,2026-02-17,296944,2.76,https://filings.xbrl.org/9ZHRYM6F437SQJ6OUG95/2025-12-31/ESEF/AT/0/rbi-2025-12-31-1-en/reports/rbi-2025-12-31-1-en.xhtml
 5,KBC Group NV,Belgium,ESEF (xhtml),2025-12-31,2026-03-31,246009,2.72,https://filings.xbrl.org/213800X3Q9LSAKRUWY91/2025-12-31/ESEF/BE/1/213800X3Q9LSAKRUWY91-2025-12-31-0-en/reports/213800X3Q9LSAKRUWY91-2025-12-31-0-en.xhtml
 6,Barclays plc,United Kingdom,PDF,2025-12-31,2026-02-09,286155,9.61,https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf
-7,Close Brothers Group plc,United Kingdom,ESEF (xhtml),2025-07-31,2025-09-30,199595,2.31,https://filings.xbrl.org/213800W73SYHR14I3X91/2025-07-31/ESEF/GB/0/213800W73SYHR14I3X91-2025-07-31/reports/213800W73SYHR14I3X91-2025-07-31-T01.xhtml
+7,Close Brothers Group plc,United Kingdom,ESEF (xhtml),2025-07-31,2025-09-30,199595,2.3,https://filings.xbrl.org/213800W73SYHR14I3X91/2025-07-31/ESEF/GB/0/213800W73SYHR14I3X91-2025-07-31/reports/213800W73SYHR14I3X91-2025-07-31-T01.xhtml
 8,HSBC Holdings plc,United Kingdom,PDF,2025-12-31,2026-02-25,248089,4.39,https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2025/annual/pdfs/hsbc-holdings-plc/260225-annual-report-and-accounts-2025.pdf?download=1
 9,Lion Finance Group plc,United Kingdom,PDF,2025-12-31,2026-03-24,166640,4.74,local (manual download from IR website)
 10,Lloyds Banking Group plc,United Kingdom,ESEF (xhtml),2025-12-31,2026-02-13,196648,3.66,https://filings.xbrl.org/549300PPXHEU2JF0AM85/2025-12-31/ESEF/GB/0/549300PPXHEU2JF0AM85-2025-12-31/reports/549300PPXHEU2JF0AM85-2025-12-31-T01.html
@@ -36,13 +36,13 @@ no,bank,country,document,fy_end,published,words,aidi,source_url
 35,Eurobank SA,Greece,PDF,2025-12-31,2026-03-06,351109,1.91,https://www.eurobank.gr/-/media/eurobank/omilos/enimerosi-ependuton/enimerosi-metoxon-eurobank/oikonomika-apotelesmata/2026/fy-2025/en-annual-report-eurobank-2025.pdf
 36,National Bank of Greece,Greece,PDF,2025-12-31,2026-03-02,250019,4.16,https://www.nbg.gr/-/jssmedia/Files/Group/enhmerwsh-ependutwn/Annual_Financial_Reports/Annual-Financial-Report-2025-EN.pdf
 37,Optima Bank SA,Greece,PDF,2025-12-31,2026-03-03,144018,0.49,https://www.optimabank.gr/media/ezlhbfei/optima_bank_notes_full_pack_31122025_final_en.pdf
-38,Piraeus Bank SA,Greece,PDF,2025-12-31,2026-02-27,255759,2.77,local (manual download from IR website): Piraeus-Bank-SA_Annual-Financial-Report-2025-of-PB.pdf
+38,Piraeus Bank SA,Greece,PDF,2025-12-31,2026-02-27,255759,2.78,local (manual download from IR website): Piraeus-Bank-SA_Annual-Financial-Report-2025-of-PB.pdf
 39,OTP Bank Nyrt.,Hungary,PDF,2025-12-31,2026-04-17,249211,0.6,https://www.otpgroup.info/static/sw/file/260417_Integrated_report_e_final_064.pdf
-40,Arion banki hf.,Iceland,ESEF (xhtml),2025-12-31,2026-02-18,129477,0.69,https://www.arionbanki.is/themes/arionbanki/arionbanki/documents/05_Bankinn/arsskyrsla/Arion%20Bank%20Annual%20and%20Sustainability%20Report%202025.pdf
+40,Arion banki hf.,Iceland,ESEF (xhtml),2025-12-31,2026-02-18,129477,0.7,https://www.arionbanki.is/themes/arionbanki/arionbanki/documents/05_Bankinn/arsskyrsla/Arion%20Bank%20Annual%20and%20Sustainability%20Report%202025.pdf
 41,Íslandsbanki hf.,Iceland,ESEF (xhtml),2025-12-31,2026-02-12,71521,5.45,https://cdn.islandsbanki.is/image/upload/v1/documents/ISB_2025_FINAL.pdf
 42,AIB Group plc,Ireland,ESEF (xhtml),2025-12-31,2026-03-03,212000,5.94,https://filings.xbrl.org/635400AKJBGNS5WNQL34/2025-12-31/ESEF/GB/0/635400AKJBGNS5WNQL34-2025-12-31/reports/635400AKJBGNS5WNQL34-2025-12-31.xhtml
 43,Bank of Ireland Group plc,Ireland,PDF,2025-12-31,2026-02-27,239918,1.92,https://investorrelations.bankofireland.com/app/uploads/Annual-Report-HoldCo-2025-WEB-high-res.pdf
-44,Permanent TSB Group Holdings plc,Ireland,ESEF (xhtml),2025-12-31,2026-03-04,74918,1.73,https://filings.xbrl.org/635400DTNHVYGZODKQ93/2025-12-31/ESEF/GB/0/635400DTNHVYGZODKQ93-2025-12-31/reports/635400DTNHVYGZODKQ93-2025-12-31-T01.xhtml
+44,Permanent TSB Group Holdings plc,Ireland,ESEF (xhtml),2025-12-31,2026-03-04,74918,1.74,https://filings.xbrl.org/635400DTNHVYGZODKQ93/2025-12-31/ESEF/GB/0/635400DTNHVYGZODKQ93-2025-12-31/reports/635400DTNHVYGZODKQ93-2025-12-31-T01.xhtml
 45,Banca Monte dei Paschi di Siena,Italy,PDF,2025-12-31,2026-03-24,523368,0.97,https://gruppomps.it/static/upload/ann/annual-report-gmps-2025-.pdf
 46,Banca Sella SpA,Italy,PDF,2025-12-31,2026-04-13,108190,1.48,https://www.sella.it/SSRDocumentDisplayer?dtdPE=1&dtdPG=BSE_ANNUALEINGLESE2025
 47,Banco BPM SpA,Italy,PDF,2025-12-31,2026-03-18,390395,1.43,https://gruppo.bancobpm.it/media/dlm_uploads/Annual-Report-2025.pdf
@@ -78,13 +78,13 @@ no,bank,country,document,fy_end,published,words,aidi,source_url
 77,Banco de Sabadell SA,Spain,PDF,2025-12-31,2026-02-20,276070,0.87,local (manual download from IR website)
 78,Banco Santander SA,Spain,PDF,2025-12-31,2026-02-24,437472,4.21,https://www.santander.com/content/dam/santander-com/en/documentos/informe-financiero-anual/2025/ifa-2025-consolidated-annual-financial-report-en.pdf
 79,Bankinter SA,Spain,PDF,2025-12-31,2026-02-19,192163,0.94,https://www.bankinter.com/file_source2/webcorporativa/estaticos/pdf/accionistas-e-inversores/informacion-financiera/informes-anuales/2025/ccaa_consolidadas_sostenibilidad_2025_en_web.pdf
-80,Caixabank SA,Spain,PDF,2025-12-31,2026-02-19,312497,5.06,local: https://multimedia.caixabank.es/lacaixa/ondemand/criteria/cuentasanuales2025/index-ENG.html
+80,CaixaBank SA,Spain,PDF,2025-12-31,2026-02-19,312497,5.06,local: https://multimedia.caixabank.es/lacaixa/ondemand/criteria/cuentasanuales2025/index-ENG.html
 81,Unicaja Banco SA,Spain,PDF,2025-12-31,2026-02-26,365073,1.07,local (manual download from IR website)
 82,NOBA Bank Group AB,Sweden,PDF,2025-12-31,2026-04-16,103545,0.97,https://storage.mfn.se/e1b3a7e1-3674-458c-b280-21263d9cc50c/annual-report-2025-noba-bank-group-ab-publ.pdf
 83,Norion Bank AB,Sweden,PDF,2025-12-31,2026-04-09,49010,0.0,https://storage.mfn.se/e15ee03e-5531-46d3-8029-6599051fe2e6/norion-bank-ab-annual-report-2025.pdf
 84,Skandinaviska Enskilda Banken (SEB),Sweden,PDF,2025-12-31,2026-03-03,174727,2.98,https://webapp.sebgroup.com/mb/mblib.nsf/dld/1C740093062958DDC1258DAE003DFAF7?opendocument
 85,Svenska Handelsbanken,Sweden,PDF,2025-12-31,2026-02-25,167255,0.12,https://www.handelsbanken.com/tron/xgpu/info/contents/v1/document/72-275957
-86,Swedbank AB,Sweden,PDF,2025-12-31,2026-02-19,177222,1.19,https://internetbank.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE277903288
+86,Swedbank AB,Sweden,PDF,2025-12-31,2026-02-19,177222,1.18,https://internetbank.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE277903288
 87,Banque Cantonale de Genève,Switzerland,PDF,2025-12-31,2026-03-12,42118,0.47,https://www.bcge.ch/documents/395713/396737/BCGE_rapport_annuel_2025_en.pdf/c8851fd1-9b3f-fe62-a3c0-67a24037292d?t=1777643591159
 88,Banque Cantonale Vaudoise,Switzerland,PDF,2025-12-31,2026-03-26,72835,0.69,local (manual download from IR website): 2025_rapport-annuel-bcv_en_web.pdf
 89,Cembra Money Bank AG,Switzerland,PDF,2025-12-31,2026-03-18,97062,1.85,https://www.cembra.ch/assets/cembra/investor-relation/berichte-und-praesentationen/finanzberichte/geschaeftsbericht-2025-en.pdf

@@ -12,7 +12,7 @@ LABEL = {"AIDI": "AI Disclosure Index (AIDI)", "AIDI_z": "AIDI (z-standardised)"
          "ln_ta": "ln(total assets)", "npl_ratio": "NPL ratio (%)", "fee_share": "Fee share (%)"}
 SHOW_CI = {"AIDI", "AIDI_z", "D_opportunities", "D_gov_risk"}
 ROW_ORDER = ["AIDI", "AIDI_z", "D_opportunities", "D_gov_risk", "roe", "cet1", "cir", "ln_ta", "npl_ratio"]
-STARS_NOTE = "* p<0.1, ** p<0.05, *** p<0.01."
+STARS_NOTE = "* p < 0.1, ** p < 0.05, *** p < 0.01."
 BASE_MODELS_NOTE = (
     "OLS regressions. Dependent variable: price-to-book ratio at 30 June 2026. AI disclosure measured as keyword hits "
     "per 10,000 words of the FY2025 annual report. HC3 standard errors in parentheses; 95 % confidence intervals in "

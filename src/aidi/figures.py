@@ -11,7 +11,7 @@ import statsmodels.formula.api as smf
 from matplotlib.colors import LinearSegmentedColormap
 
 from aidi.config import FIGURES_DIR, META_DIR
-from aidi.descriptives import country_label
+from aidi.descriptives import country_label, exact_density
 
 WIDTH = 15 / 2.54  # text width in inches
 # Frankfurt School corporate colours (theme of the official FS PowerPoint template)
@@ -22,7 +22,7 @@ CATEGORIES = [("D_ai_core", "AI Core"), ("D_gen_ai", "Generative AI"),
 # short labels for the top-15 chart and the scatter plot: first word of the Bloomberg name, with these exceptions
 SHORT = {"Ubs": "UBS", "Banca": "Banca Transilvania", "Bawag": "BAWAG", "Natwest": "NatWest",
          "Finecobank": "FinecoBank", "Ringkjoebing": "Ringkjøbing", "Nova": "NLB", "Aib": "AIB",
-         "Mbank": "mBank", "Lion": "Lion Finance", "Hsbc": "HSBC", "Sparebank": "SpareBank 1 Sør-Norge"}
+         "Mbank": "mBank", "Lion": "Lion Finance", "Caixabank": "CaixaBank", "Islandsbanki": "Íslandsbanki", "Hsbc": "HSBC", "Sparebank": "SpareBank 1 Sør-Norge"}
 FULL = {"ING BANK SLASKI SA": "ING Bank Śląski", "ING GROEP NV": "ING Groep"}
 LEGAL_FORM = r"\s+(SA|AG|plc|SpA|AB|ASA|Oyj|Nyrt\.|a\.s\.|hf\.|A/S|AS|NV|Abp|Group|Holdings|Bank Group|DD)"
 
@@ -86,7 +86,7 @@ def top_banks(d, n=15):
         ax.barh(y, top[col].values, left=left, color=colour, label=label, height=0.65)
         left += top[col].values
     ax.set_yticks(y, top["name"].map(short_name))
-    for yy, v, total in zip(y, left, np.round(top["AIDI"].values, 2)):  # rounded as in the tables
+    for yy, v, total in zip(y, left, exact_density(top["hits"], top["words"])):  # rounded once, as in Table B1
         ax.text(v + 0.1, yy, f"{total:.2f}", va="center", fontsize=10, color=FS_NAVY)
     ax.set_xlabel("Mentions per 10,000 words")
     ax.legend(ncol=2, frameon=False, loc="upper center", bbox_to_anchor=(0.4, -0.13))
@@ -100,8 +100,10 @@ def scatter(d):
     ax.scatter(d.AIDI, d.pb, s=16, color=FS_NAVY)
     x = np.linspace(0, d.AIDI.max(), 50)
     ax.plot(x, fit.params.iloc[0] + fit.params.iloc[1] * x, color=FS_NAVY, lw=1)
+    offset = {"NatWest": (4, -12), "Ringkjøbing": (4, 5), "BAWAG": (4, -11)}  # keep labels off the line and apart
     for _, row in d[(d.AIDI > 6.5) | (d.pb > 3)].iterrows():
-        ax.annotate(short_name(row["name"]), (row.AIDI, row.pb), xytext=(4, 3), textcoords="offset points", fontsize=10)
+        name = short_name(row["name"])
+        ax.annotate(name, (row.AIDI, row.pb), xytext=offset.get(name, (4, 3)), textcoords="offset points", fontsize=10)
     ax.text(0.97, 0.06, f"$R^2$ = {fit.rsquared:.2f}", transform=ax.transAxes, ha="right", color=FS_NAVY,
             bbox=dict(boxstyle="round", fc="white", ec=FS_NAVY))
     ax.set_xlabel("AI Disclosure Index (mentions per 10,000 words)")
@@ -119,7 +121,9 @@ def heatmap(d):
         label = label.str.replace(LEGAL_FORM + "$", "", regex=True)
     label = label.replace({"Banco Bilbao Vizcaya Argentaria (BBVA)": "BBVA", "Skandinaviska Enskilda Banken (SEB)": "SEB",
                            "Banca Monte dei Paschi di Siena": "Monte dei Paschi", "Banco di Desio e della Brianza": "Banco Desio",
-                           "BRD – Groupe Société Générale": "BRD"})
+                           "BRD – Groupe Société Générale": "BRD", "Bank Handlowy w Warszawie": "Bank Handlowy",
+                           "Raiffeisen Bank International": "Raiffeisen Bank Int.", "Banque Cantonale de Genève": "BC de Genève",
+                           "Banque Cantonale Vaudoise": "BC Vaudoise"})
     d = d.assign(label=label).sort_values("AIDI", ascending=False).reset_index(drop=True)
     d["label"] = [f"{i + 1}. {n}" for i, n in enumerate(d["label"])]
     cmap = LinearSegmentedColormap.from_list("fs", ["#ffffff", FS_CYAN, FS_BLUE, FS_NAVY])
@@ -128,18 +132,20 @@ def heatmap(d):
     half = (len(d) + 1) // 2
     fig = plt.figure(figsize=(WIDTH, 8.9))
     for k, part in enumerate([d.iloc[:half], d.iloc[half:]]):
-        ax = fig.add_axes([0.25 + k * 0.5, 0.01, 0.24, 0.93])  # 25 % of the width for names, 24 % for cells
-        values = part[cols].to_numpy()
+        ax = fig.add_axes([0.266 + k * 0.498, 0.01, 0.232, 0.93])  # 27 % of the width for names, 23 % for cells
+        words = part["words"].to_numpy()[:, None]
+        values = exact_density(np.rint(part[cols].to_numpy() * words / 1e4), words)  # from the integer hit counts
+        total = exact_density(part["hits"], part["words"]).to_numpy()
         ax.imshow(values, cmap=cmap, vmin=0, vmax=4, aspect="auto", extent=(-0.5, 3.5, len(part) - 0.5, -0.5))
         for r, row in enumerate(values):
             for c, v in enumerate(row):
-                ax.text(c, r, f"{v:.1f}", ha="center", va="center", fontsize=7, color="white" if v > 2 else "black")
-            ax.text(4.15, r, f"{np.round(part['AIDI'].iloc[r], 2):.2f}", ha="center", va="center", fontsize=7,
+                ax.text(c, r, f"{v:.1f}", ha="center", va="center", fontsize=9, color="white" if v > 2 else "black")
+            ax.text(4.2, r, f"{total[r]:.2f}", ha="center", va="center", fontsize=9,
                     color=FS_NAVY, weight="bold")
         ax.set_xlim(-0.5, 4.7)
         ax.set_ylim(half - 0.5, -0.5)
-        ax.set_yticks(range(len(part)), part["label"], fontsize=7.5)
-        ax.set_xticks(range(5), heads, fontsize=7.5)
+        ax.set_yticks(range(len(part)), part["label"], fontsize=9)
+        ax.set_xticks(range(5), heads, fontsize=8.5)
         ax.xaxis.tick_top()
         ax.tick_params(length=0)
         for side in ax.spines.values():
