@@ -19,8 +19,8 @@ BASE_MODELS_NOTE = (
     "brackets for the AI disclosure variables. In models with country fixed effects, countries with only one bank are "
     f"excluded. Model (4) is restricted to banks with NPL data. {STARS_NOTE}")
 ROBUSTNESS_NOTE = (
-    "Each row reports one OLS regression. Controls: ROE, CET1 ratio, cost-income ratio, ln(total assets); country fixed "
-    "effects unless stated otherwise; HC3 standard errors. Narrative-only reports: annual reports without financial "
+    "Each row reports one OLS regression, except the last two rows, which belong to the same regression. Controls: ROE, "
+    "CET1 ratio, cost-income ratio, ln(total assets); country fixed effects unless stated otherwise; HC3 standard errors. Narrative-only reports: annual reports without financial "
     "statements. Own P/B: market capitalisation at 30 June 2026 divided by total common equity FY2025.")
 
 

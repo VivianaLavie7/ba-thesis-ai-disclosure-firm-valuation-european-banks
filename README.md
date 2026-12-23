@@ -10,7 +10,7 @@ Replication package for the BSc thesis *AI Disclosure and Firm Valuation: Eviden
 
 **Design.** The AI Disclosure Index (AIDI) counts AI-related keywords in the FY2025 annual reports of 91 listed European banks, in four categories (AI Core, Generative AI, AI Governance, AI Risk / Regulation), per 10,000 words. The index is related to the price-to-book ratio at 30 June 2026 in a cross-sectional OLS regression with ROE, CET1 ratio, cost-income ratio, ln(total assets), country fixed effects and HC3 standard errors.
 
-**Main result.** No significant association: AIDI coefficient −0.040 (SE 0.059, p = 0.50, N = 85; `results/base_models.csv`).
+**Main result.** No significant association: AIDI coefficient −0.045 (SE 0.058, p = 0.44, N = 85; `results/base_models.csv`).
 
 ---
 
@@ -22,7 +22,8 @@ Replication package for the BSc thesis *AI Disclosure and Firm Valuation: Eviden
 4. [Data availability](#data-availability)
 5. [Computational requirements](#computational-requirements)
 6. [Known limitations of the counting rules](#known-limitations-of-the-counting-rules)
-7. [Citation and license](#citation-and-license)
+7. [Changes](#changes)
+8. [Citation and license](#citation-and-license)
 
 ## Quick start
 
@@ -52,7 +53,7 @@ python run_all.py
 └── tests/                      counting rules (against stored expected output), dataset and models
 ```
 
-Data flow: `data/raw → data/interim → data/processed → results → tables, figures`. IDs such as `A35` in comments refer to the author's decision log (assumptions A1–A42; main decisions in Table B2 of the thesis).
+Data flow: `data/raw → data/interim → data/processed → results → tables, figures`. IDs such as `A35` in comments refer to the author's decision log (assumptions A1–A43; main decisions in Table B2 of the thesis).
 
 ## From the thesis to the code
 
@@ -107,7 +108,13 @@ Five weaknesses of the counting rules are documented as expected failures (`xfai
 4. the context anchor is case-insensitive;
 5. hyphens at line ends are removed.
 
-`robustness/counting_rules.py` recounts the index with all five corrected. The corrected index correlates at 0.994 with the main index and leaves the result unchanged (coefficient −0.053, p = 0.41; `results/robustness_counting_rules.csv`).
+`robustness/counting_rules.py` recounts the index with all five corrected. The corrected index correlates at 0.995 with the main index and leaves the result unchanged (coefficient −0.056, p = 0.37; `results/robustness_counting_rules.csv`).
+
+## Changes
+
+**Version 1.1 (2026-12-24).** Text outside the visible page is no longer counted. Some PDF files store double pages, so that the text of the neighbouring page lies invisibly next to the page and was read twice. The number of keyword hits changes for three banks (SpareBank 1 Sør-Norge, NatWest, BPER) and falls from 4,690 to 4,637; all results were recalculated. The AIDI coefficient is −0.045 (p = 0.44) instead of −0.040 (p = 0.50), so the conclusion is unchanged. The correction is in `src/aidi/text.py`, with tests in `tests/test_text.py`.
+
+**Version 1.0 (2026-12-22).** First release.
 
 ## Citation and license
 

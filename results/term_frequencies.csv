@@ -1,16 +1,16 @@
 term_id,category,hits,banks,examples,share,cumulative
-C02,ai_core,2275,84,"AI, AI-driven, AI-based",48.507462686567166,48.507462686567166
-C01,ai_core,923,83,"artificial intelligence, Artificial Intelligence, Artificial intelligence",19.680170575692962,68.18763326226014
-G01,gen_ai,347,49,"GenAI, generative AI, Generative AI",7.398720682302772,75.5863539445629
-R08,ai_risk_reg,229,50,"cybersecurity, data protection, model risk",4.88272921108742,80.46908315565032
-C03,ai_core,103,40,"machine learning, Machine Learning, machine-learning",2.1961620469083156,82.66524520255864
-R01,ai_risk_reg,100,34,"AI Act, Artificial Intelligence Act, EU AI Act",2.1321961620469083,84.79744136460555
-G06,gen_ai,88,34,"Copilot, Microsoft Copilot, AI Assistant",1.8763326226012793,86.67377398720683
-C08,ai_core,84,32,"chatbot, chatbots, Chatbot",1.791044776119403,88.46481876332624
-R04,ai_risk_reg,74,20,"AI Risk, AI risk, AI risks",1.5778251599147122,90.04264392324095
-V05,ai_governance,72,25,"transparency, fairness, bias",1.535181236673774,91.57782515991472
-G05,gen_ai,61,24,"agentic AI, AI agents, Agentic AI",1.300639658848614,92.87846481876333
-V01,ai_governance,61,25,"Responsible AI, responsible AI, trustworthy AI",1.300639658848614,94.17910447761194
-C12,ai_core,49,23,"advanced analytics, Advanced Analytics, digital assistant",1.044776119402985,95.22388059701493
-V07,ai_governance,47,20,"AI strategy, AI Strategy, AI Policy",1.0021321961620469,96.22601279317698
-V06,ai_governance,36,20,"AI governance, AI Governance, governance of AI",0.767590618336887,96.99360341151386
+C02,ai_core,2255,84,"AI, AI-driven, AI-based",48.6305801164546,48.6305801164546
+C01,ai_core,906,83,"artificial intelligence, Artificial Intelligence, Artificial intelligence",19.538494716411474,68.16907483286607
+G01,gen_ai,344,49,"GenAI, generative AI, Generative AI",7.418589605348285,75.58766443821436
+R08,ai_risk_reg,225,50,"cybersecurity, data protection, model risk",4.8522751779167566,80.43993961613111
+C03,ai_core,102,40,"machine learning, Machine Learning, machine-learning",2.199698080655596,82.6396376967867
+R01,ai_risk_reg,98,34,"AI Act, Artificial Intelligence Act, EU AI Act",2.113435410825965,84.75307310761268
+G06,gen_ai,88,34,"Copilot, Microsoft Copilot, AI Assistant",1.897778736251887,86.65085184386457
+C08,ai_core,84,32,"chatbot, chatbots, Chatbot",1.8115160664222558,88.46236791028683
+R04,ai_risk_reg,74,20,"AI Risk, AI risk, AI risks",1.5958593918481776,90.05822730213501
+V05,ai_governance,69,25,"transparency, fairness, bias",1.4880310545611386,91.54625835669614
+G05,gen_ai,61,24,"agentic AI, AI agents, Agentic AI",1.3155057149018763,92.86176407159802
+V01,ai_governance,61,25,"Responsible AI, responsible AI, trustworthy AI",1.3155057149018763,94.17726978649989
+C12,ai_core,49,23,"advanced analytics, Advanced Analytics, digital assistant",1.0567177054129826,95.23398749191287
+V07,ai_governance,46,20,"AI strategy, AI Strategy, AI Policy",0.9920207030407591,96.22600819495364
+V06,ai_governance,36,20,"AI governance, AI Governance, governance of AI",0.7763640284666811,97.00237222342032

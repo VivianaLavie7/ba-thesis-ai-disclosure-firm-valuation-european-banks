@@ -16,16 +16,16 @@ def d():
 def test_base_model(d):
     r = models.fit(models.BASE, d)
     assert int(r.nobs) == 85
-    assert round(r.params.AIDI, 3) == -0.040 and round(r.bse.AIDI, 3) == 0.059
+    assert round(r.params.AIDI, 3) == -0.045 and round(r.bse.AIDI, 3) == 0.058
     lo, hi = r.conf_int().loc["AIDI"]
-    assert (round(lo, 3), round(hi, 3)) == (-0.155, 0.076)
+    assert (round(lo, 3), round(hi, 3)) == (-0.158, 0.068)
 
 
 def test_no_fe_model_with_same_sample(d):
     """Section 5.1: without country FE the coefficient is similar in the 85 banks of model (1)."""
     r = models.no_fe_same_sample(d).iloc[0]
     assert r.n == 85
-    assert round(r.coef, 3) == -0.057 and round(r.p, 2) == 0.09
+    assert round(r.coef, 3) == -0.057 and round(r.p, 2) == 0.08
 
 
 def test_npl_model_sample(d):
@@ -54,4 +54,4 @@ def test_t_interval_note(d):
     """Table 7 note: the AIDI interval of model (1) with t critical values (62 degrees of freedom)."""
     from aidi import tables
     assert tables.t_interval_note(models.base_models(d)).endswith("(62 degrees of freedom) the 95 % interval of the "
-                                                                   "AIDI coefficient in model (1) is [-0.158, 0.078].")
+                                                                   "AIDI coefficient in model (1) is [-0.160, 0.071].")

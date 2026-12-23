@@ -26,16 +26,16 @@ def sample_selection(screen, d, report_cutoff=120):
     complete = core & screen.cet1.notna()
     no_report = complete & screen.english_report.isna()
     steps = [
-        ("Listed banks in Bloomberg screen (EU, UK, CH, NO, IS)", len(screen), ""),
-        ("– missing ROE, cost-income ratio, total assets or P/B", -int((~core).sum()), "A7"),
-        ("– missing CET1 ratio", -int((core & screen.cet1.isna()).sum()), "A7"),
-        ("Banks with complete financial data", int(complete.sum()), ""),
-        (f"– not among the {report_cutoff} largest banks (reports not collected)", -int((no_report & (rank > report_cutoff)).sum()), "A8, A17"),
-        ("– no usable English consolidated report", -int((no_report & (rank <= report_cutoff)).sum()), "A6, A10, A16, A26"),
-        ("Final sample", len(d), ""),
-        ("of which in country-FE models (countries with ≥ 2 banks)", int((d.groupby("country").country.transform("size") > 1).sum()), "A37"),
+        ("Listed banks in Bloomberg screen (EU, UK, CH, NO, IS), incl. UBS and ABN AMRO", len(screen)),
+        ("– missing ROE, cost-income ratio, total assets or P/B", -int((~core).sum())),
+        ("– missing CET1 ratio", -int((core & screen.cet1.isna()).sum())),
+        ("Banks with complete financial data", int(complete.sum())),
+        (f"– not among the {report_cutoff} largest banks (reports not collected)", -int((no_report & (rank > report_cutoff)).sum())),
+        ("– no usable English consolidated report", -int((no_report & (rank <= report_cutoff)).sum())),
+        ("Final sample", len(d)),
+        ("of which in country-FE models (countries with ≥ 2 banks)", int((d.groupby("country").country.transform("size") > 1).sum())),
     ]
-    return pd.DataFrame(steps, columns=["step", "banks", "assumption"])
+    return pd.DataFrame(steps, columns=["step", "banks"])
 
 
 def summary(d):

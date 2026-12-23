@@ -20,9 +20,9 @@ Weighted precision P = sum_h (N_h / N) * p_h:
 
 | stratum   |   index_hits |   weight |   hits |   about_ai |   precision |   wilson_low |
 |:----------|-------------:|---------:|-------:|-----------:|------------:|-------------:|
-| R08       |          229 |    0.049 |     10 |          7 |         0.7 |        0.397 |
-| V05       |           72 |    0.015 |      5 |          3 |         0.6 |        0.231 |
-| random    |         4389 |    0.936 |     15 |         15 |         1   |        0.796 |
+| R08       |          225 |    0.049 |     10 |          7 |         0.7 |        0.397 |
+| V05       |           69 |    0.015 |      5 |          3 |         0.6 |        0.231 |
+| random    |         4343 |    0.937 |     15 |         15 |         1   |        0.796 |
 
 Precision weighted by stratum size in the index: 98%; with every stratum at its Wilson lower bound: 77%.
 

@@ -52,8 +52,8 @@ print(f"{len(d)} banks, {d.country.nunique()} countries, {len(hits):,} keyword h
 # %%
 sel = save(desc.sample_selection(screen, d), "sample_selection")
 show(tables.frame(sel.rename(columns=str.capitalize), "sample_selection", "Sample selection", index=False,
-                  notes="Bloomberg EQS screen. IDs refer to the decision log (assumptions A1–A42; main decisions in Table B2). Reports were collected for the 120 largest "
-                        "banks of an earlier version of the screen (A8), so the split of the last two exclusions is approximate."))
+                  notes="Bloomberg EQS screen. Reports were collected for the 120 largest banks of an earlier version of the screen, "
+                        "so the split of the last two exclusions is approximate."))
 
 # %% [markdown]
 # ## 2. Descriptive statistics

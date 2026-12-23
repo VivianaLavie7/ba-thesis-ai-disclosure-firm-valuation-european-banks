@@ -23,7 +23,8 @@ CATEGORIES = [("D_ai_core", "AI Core"), ("D_gen_ai", "Generative AI"),
 SHORT = {"Ubs": "UBS", "Banca": "Banca Transilvania", "Bawag": "BAWAG", "Natwest": "NatWest",
          "Finecobank": "FinecoBank", "Ringkjoebing": "Ringkjøbing", "Nova": "NLB", "Aib": "AIB",
          "Mbank": "mBank", "Lion": "Lion Finance", "Caixabank": "CaixaBank", "Islandsbanki": "Íslandsbanki", "Hsbc": "HSBC", "Sparebank": "SpareBank 1 Sør-Norge"}
-FULL = {"ING BANK SLASKI SA": "ING Bank Śląski", "ING GROEP NV": "ING Groep"}
+FULL = {"ING BANK SLASKI SA": "ING Bank Śląski", "ING GROEP NV": "ING Groep",
+        "BANCO SANTANDER SA": "Banco Santander"}
 LEGAL_FORM = r"\s+(SA|AG|plc|SpA|AB|ASA|Oyj|Nyrt\.|a\.s\.|hf\.|A/S|AS|NV|Abp|Group|Holdings|Bank Group|DD)"
 
 plt.rcParams.update({"font.family": "Times New Roman", "mathtext.fontset": "stix", "font.size": 11,
@@ -100,7 +101,7 @@ def scatter(d):
     ax.scatter(d.AIDI, d.pb, s=16, color=FS_NAVY)
     x = np.linspace(0, d.AIDI.max(), 50)
     ax.plot(x, fit.params.iloc[0] + fit.params.iloc[1] * x, color=FS_NAVY, lw=1)
-    offset = {"NatWest": (4, -12), "Ringkjøbing": (4, 5), "BAWAG": (4, -11)}  # keep labels off the line and apart
+    offset = {"NatWest": (-17, -13), "Ringkjøbing": (4, 5), "BAWAG": (4, -11)}  # keep labels off the line and apart
     for _, row in d[(d.AIDI > 6.5) | (d.pb > 3)].iterrows():
         name = short_name(row["name"])
         ax.annotate(name, (row.AIDI, row.pb), xytext=offset.get(name, (4, 3)), textcoords="offset points", fontsize=10)
